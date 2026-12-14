@@ -54,7 +54,24 @@ Kernelyx brings essential system monitoring and management tools together in a s
 
 ## Screenshots
 
-Screenshots will be added in a future update.
+### Task Manager
+![Kernelyx Task Manager](screenshots/Task%20Manager.png)
+
+### System Care
+![Kernelyx System Care](screenshots/System%20Care.png)
+
+### App Installer
+![Kernelyx App Installer](screenshots/App%20Installer.png)
+
+### Uninstaller
+![Kernelyx Uninstaller](screenshots/Uninstaller.png)
+
+### Updater
+![Kernelyx Updater](screenshots/Updater.png)
+
+### Settings
+![Kernelyx Settings](screenshots/Settings.png)
+
 
 ## Supported Languages
 
