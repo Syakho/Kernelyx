@@ -1,6 +1,3 @@
-cd /home/behruz/Masaüstü/Kernelyx
-
-cat > README.md <<'EOF'
 # Kernelyx
 
 **A modern Linux system management application built with Python and PyQt6.**
